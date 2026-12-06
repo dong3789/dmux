@@ -39,7 +39,7 @@ export function useWorkspaces() {
 
   const addWorkspace = useCallback(async (repoPath: string) => {
     const validPath = await invoke<string>('validate_repo_path', { path: repoPath });
-    const name = validPath.split('/').filter(Boolean).pop() || 'repo';
+    const name = validPath.split(/[\\/]/).filter(Boolean).pop() || 'repo';
     const ws: Workspace = { id: generateId(), name, repoPath: validPath };
     setWorkspaces(prev => {
       const next = [...prev, ws];

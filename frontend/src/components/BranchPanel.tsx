@@ -198,7 +198,7 @@ export function BranchPanel({ workspaceName, worktrees, onOpenBranch, onAddBranc
                   )}
                   <div className="accordion-detail">
                     <span className="detail-label">Path</span>
-                    <span className="detail-path">{wt.path.split('/').slice(-2).join('/')}</span>
+                    <span className="detail-path">{wt.path.split(/[\\/]/).slice(-2).join('/')}</span>
                   </div>
                   <div className="accordion-actions">
                     <button className="bp-btn-open" onClick={() => onOpenBranch(wt)}>
