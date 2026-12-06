@@ -59,7 +59,7 @@ dmux is a standalone desktop terminal application that combines:
 #### Prerequisites
 
 - [Rust](https://rustup.rs/) (1.77+)
-- [Node.js](https://nodejs.org/) (18+)
+- [Node.js](https://nodejs.org/) (20.19+ or 22.12+, required by Vite 8)
 - Git
 - tmux (`brew install tmux`)
 
@@ -100,7 +100,7 @@ The built app will be at:
 
 3. **Windows 측 설치**
    - [Rust](https://rustup.rs/) (1.77+)
-   - [Node.js](https://nodejs.org/) (18+)
+   - [Node.js](https://nodejs.org/) (20.19+ or 22.12+, required by Vite 8)
    - [Visual Studio Build Tools](https://visualstudio.microsoft.com/visual-cpp-build-tools/) (C++ 빌드 도구)
 
 #### Development
